@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLC - Leader Learning Center</title>
+  <style>
+    body { font-family: "Tajawal", sans-serif; margin: 0; direction: rtl; background-color: #f9fafc; color: #333; }
+    header { background: linear-gradient(90deg, #004aad, #d32f2f); color: white; text-align: center; padding: 30px 15px; }
+    header img { width: 120px; margin-bottom: 10px; }
+    nav { background-color: #002f6c; display: flex; flex-wrap: wrap; justify-content: center; }
+    nav a { color: white; padding: 12px 18px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+    nav a:hover { background-color: #1976d2; border-radius: 5px; }
+    section { padding: 20px; max-width: 950px; margin: auto; }
+    .card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    footer { background: #004aad; color: white; text-align: center; padding: 15px; margin-top: 40px; }
+    img { max-width: 100%; border-radius: 10px; }
+    h2 { color: #004aad; }
+    ul { line-height: 1.8; }
+    .contact a { color: #004aad; text-decoration: none; font-weight: bold; }
+    .branches { display: grid; gap: 10px; }
+    .branch { background: #f2f6ff; padding: 10px 15px; border-radius: 8px; border: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://raw.githubusercontent.com/user/repo/main/logo.jpg" alt="LLC Logo" />
+  <h1>LLC - Leader Learning Center</h1>
+  <p>مدرسة الدعم المواد واللغات</p>
+</header>
+
+<nav>
+  <a href="#about">عن المدرسة</a>
+  <a href="#courses">الدورات</a>
+  <a href="#branches">الفروع</a>
+  <a href="#contact">اتصل بنا</a>
+</nav>
+
+<section id="about">
+  <div class="card">
+    <h2>عن المدرسة</h2>
+    <p>LLC - Leader Learning Center هو مركز متخصص في تقديم دروس الدعم لجميع المستويات الدراسية، مع برامج لغات حديثة لتطوير مهارات الطلاب في التواصل والفهم.</p>
+    <p>نهدف إلى مساعدة التلاميذ على التفوق الأكاديمي وبناء الثقة في النفس من خلال متابعة فردية وتوجيه تربوي فعّال.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/School_building.jpg" alt="مبنى المدرسة">
+  </div>
+</section>
+
+<section id="courses">
+  <div class="card">
+    <h2>المواد واللغات المتوفرة</h2>
+    <ul>
+      <li>📘 الرياضيات</li>
+      <li>📗 اللغة العربية</li>
+      <li>📙 اللغة الفرنسية</li>
+      <li>📕 اللغة الإنجليزية</li>
+      <li>🔬 العلوم الطبيعية</li>
+      <li>⚗️ الفيزياء والكيمياء</ul>li>
+  </div>
+</section>
+
+<section id="branches">
+  <div class="card">
+    <h2>فروعنا</h2>
+    <div class="branches">
+      <div class="branch">
+        <strong>LLC 1:</strong> الرقم 184 بلوك 16 رحمة 1 (السبعين)
+      </div>
+      <div class="branch">
+        <strong>LLC 2:</strong> الرقم 584 مقابل مقهى عادل، الرحمة 2 (الثمانين)
+      </div>
+      <p>📍 المدينة: الرحمة - دار بوعزة - الدار البيضاء</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card contact">
+    <h2>اتصل بنا</h2>
+    <p>📞 الهاتف: 0681018261</p>
+    <p>✉️ البريد الإلكتروني: <a href="mailto:leaderlearningcenter@gmail.com">leaderlearningcenter@gmail.com</a></p>
+    <p>تابعونا على:
+      <a href="#">Facebook</a> |
+      <a href="#">Instagram</a> |
+      <a href="#">WhatsApp</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> LLC - Leader Learning Center | جميع الحقوق محفوظة</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+  </html>
